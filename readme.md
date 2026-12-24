@@ -53,7 +53,7 @@
     - Deskripsi kejadian
     - Lokasi / kronologi
 - Validasi:
-    - Tidak boleh ada field kosong!
+    - Tidak boleh ada field kosong
 
 Made by : Kelompok 9
 
